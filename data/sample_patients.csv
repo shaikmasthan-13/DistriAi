@@ -1,0 +1,51 @@
+patient_code,full_name,age,gender,phone,village,camp_id,diabetes_years,diabetes_type,has_hypertension,notes
+DEMO-2026-001,Lakshmi Narayana,58,Female,9000000101,Narsapur,CAMP-DEMO-01,8.0,Type 2,1,[SAMPLE/DEMO DATA] Reports mild night glare
+DEMO-2026-002,Venkatesh Goud,64,Male,9000000102,Narsapur,CAMP-DEMO-01,12.0,Type 2,1,[SAMPLE/DEMO DATA] Irregular medication adherence
+DEMO-2026-003,Padma Kumari,49,Female,9000000103,Shamirpet,CAMP-DEMO-01,4.5,Type 2,0,[SAMPLE/DEMO DATA] Routine annual camp check
+DEMO-2026-004,Raju Yadav,52,Male,9000000104,Shamirpet,CAMP-DEMO-01,6.0,Type 2,1,[SAMPLE/DEMO DATA] Blurred reading vision
+DEMO-2026-005,Anitha Reddy,43,Female,9000000105,Medchal,CAMP-DEMO-02,3.0,Type 2,0,[SAMPLE/DEMO DATA] No visual complaints
+DEMO-2026-006,Srinivas Chary,67,Male,9000000106,Medchal,CAMP-DEMO-02,15.0,Type 2,1,[SAMPLE/DEMO DATA] Long-standing diabetes
+DEMO-2026-007,Kavitha Devi,55,Female,9000000107,Gajwel,CAMP-DEMO-02,9.0,Type 2,1,[SAMPLE/DEMO DATA] Missed previous eye check
+DEMO-2026-008,Mallesh Nayak,61,Male,9000000108,Gajwel,CAMP-DEMO-02,10.0,Type 2,0,[SAMPLE/DEMO DATA] Floaters reported in left eye
+DEMO-2026-009,Swapna Begum,38,Female,9000000109,Ibrahimpatnam,CAMP-DEMO-03,2.0,Gestational,0,[SAMPLE/DEMO DATA] Post-partum follow-up
+DEMO-2026-010,Narasimha Rao,70,Male,9000000110,Ibrahimpatnam,CAMP-DEMO-03,18.0,Type 2,1,[SAMPLE/DEMO DATA] Prior cataract surgery right eye
+DEMO-2026-011,Suvarna Bai,47,Female,9000000111,Narsapur,CAMP-DEMO-01,5.0,Type 2,0,[SAMPLE/DEMO DATA] Routine screening
+DEMO-2026-012,Prakash Mudiraj,59,Male,9000000112,Shamirpet,CAMP-DEMO-01,7.5,Type 2,1,[SAMPLE/DEMO DATA] Elevated fasting glucose
+DEMO-2026-013,Revathi Sharma,51,Female,9000000113,Medchal,CAMP-DEMO-02,6.0,Type 2,0,[SAMPLE/DEMO DATA] Works outdoors; slight glare
+DEMO-2026-014,Babu Rao,63,Male,9000000114,Gajwel,CAMP-DEMO-02,11.0,Type 2,1,[SAMPLE/DEMO DATA] Foot numbness also noted
+DEMO-2026-015,Saritha Devi,45,Female,9000000115,Ibrahimpatnam,CAMP-DEMO-03,3.5,Type 2,0,[SAMPLE/DEMO DATA] First eye screening
+DEMO-2026-016,Kiran Kumar,35,Male,9000000116,Narsapur,CAMP-DEMO-01,5.0,Type 1,0,[SAMPLE/DEMO DATA] On insulin therapy
+DEMO-2026-017,Vijaya Lakshmi,56,Female,9000000117,Shamirpet,CAMP-DEMO-01,8.5,Type 2,1,[SAMPLE/DEMO DATA] Occasional headaches
+DEMO-2026-018,Satyanarayana M,66,Male,9000000118,Medchal,CAMP-DEMO-02,14.0,Type 2,1,[SAMPLE/DEMO DATA] Needs follow-up reminder
+DEMO-2026-019,Demo Patient 019,24,Female,,Sample Village North,CAMP-DEMO-04,1.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-020,Demo Patient 020,31,Male,,Sample Village South,CAMP-DEMO-04,3.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-021,Demo Patient 021,42,Female,,Sample Village East,CAMP-DEMO-05,5.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-022,Demo Patient 022,55,Male,,Sample Village West,CAMP-DEMO-05,8.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-023,Demo Patient 023,63,Female,,Sample Village North,CAMP-DEMO-04,12.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-024,Demo Patient 024,27,Male,,Sample Village South,CAMP-DEMO-04,2.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-025,Demo Patient 025,38,Female,,Sample Village East,CAMP-DEMO-05,4.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-026,Demo Patient 026,49,Male,,Sample Village West,CAMP-DEMO-05,7.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-027,Demo Patient 027,59,Female,,Sample Village North,CAMP-DEMO-04,10.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-028,Demo Patient 028,34,Male,,Sample Village South,CAMP-DEMO-04,3.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-029,Demo Patient 029,45,Female,,Sample Village East,CAMP-DEMO-05,6.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-030,Demo Patient 030,52,Male,,Sample Village West,CAMP-DEMO-05,9.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-031,Demo Patient 031,68,Female,,Sample Village North,CAMP-DEMO-04,15.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-032,Demo Patient 032,29,Male,,Sample Village South,CAMP-DEMO-04,2.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-033,Demo Patient 033,41,Female,,Sample Village East,CAMP-DEMO-05,5.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-034,Demo Patient 034,57,Male,,Sample Village West,CAMP-DEMO-05,11.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-035,Demo Patient 035,62,Female,,Sample Village North,CAMP-DEMO-04,13.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-036,Demo Patient 036,22,Male,,Sample Village South,CAMP-DEMO-04,1.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-037,Demo Patient 037,36,Female,,Sample Village East,CAMP-DEMO-05,4.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-038,Demo Patient 038,48,Male,,Sample Village West,CAMP-DEMO-05,7.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-039,Demo Patient 039,65,Female,,Sample Village North,CAMP-DEMO-04,14.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-040,Demo Patient 040,33,Male,,Sample Village South,CAMP-DEMO-04,3.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-041,Demo Patient 041,44,Female,,Sample Village East,CAMP-DEMO-05,6.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-042,Demo Patient 042,53,Male,,Sample Village West,CAMP-DEMO-05,9.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-043,Demo Patient 043,70,Female,,Sample Village North,CAMP-DEMO-04,18.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-044,Demo Patient 044,26,Male,,Sample Village South,CAMP-DEMO-04,2.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-045,Demo Patient 045,39,Female,,Sample Village East,CAMP-DEMO-05,5.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-046,Demo Patient 046,50,Male,,Sample Village West,CAMP-DEMO-05,8.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-047,Demo Patient 047,60,Female,,Sample Village North,CAMP-DEMO-04,12.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-048,Demo Patient 048,30,Male,,Sample Village South,CAMP-DEMO-04,3.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-049,Demo Patient 049,43,Female,,Sample Village East,CAMP-DEMO-05,6.0,Type 2,1,[SAMPLE/DEMO DATA] Fictional walkthrough record
+DEMO-2026-050,Demo Patient 050,56,Male,,Sample Village West,CAMP-DEMO-05,10.0,Type 2,0,[SAMPLE/DEMO DATA] Fictional walkthrough record
